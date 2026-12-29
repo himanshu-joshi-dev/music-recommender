@@ -1,0 +1,25 @@
+track_name,artists,genre,danceability,energy,valence,tempo,acousticness,instrumentalness
+Blinding Lights,The Weeknd,Synthpop,0.514,0.730,0.334,171.005,0.001,0.000
+Starboy,The Weeknd,R&B,0.679,0.587,0.486,186.003,0.141,0.000
+Save Your Tears,The Weeknd,Synthpop,0.680,0.826,0.644,118.051,0.021,0.000
+Midnight City,M83,Electronic,0.515,0.818,0.415,105.005,0.011,0.003
+Take On Me,a-ha,Synthpop,0.573,0.902,0.876,84.412,0.018,0.001
+Levitating,Dua Lipa,Pop,0.702,0.825,0.915,102.977,0.009,0.000
+Don't Start Now,Dua Lipa,Pop,0.793,0.793,0.679,123.950,0.012,0.000
+Physical,Dua Lipa,Synthpop,0.647,0.844,0.746,146.962,0.014,0.001
+Someone Like You,Adele,Ballad,0.556,0.319,0.294,135.187,0.893,0.000
+All Too Well,Taylor Swift,Indie Pop,0.631,0.518,0.453,93.023,0.274,0.000
+Fix You,Coldplay,Alternative,0.209,0.417,0.124,138.178,0.164,0.002
+The Scientist,Coldplay,Alternative,0.557,0.442,0.213,146.277,0.731,0.000
+Night Changes,One Direction,Pop,0.672,0.520,0.370,120.001,0.859,0.000
+Heat Waves,Glass Animals,Indie Pop,0.761,0.525,0.531,80.870,0.440,0.000
+Sweater Weather,The Neighbourhood,Indie Rock,0.612,0.807,0.398,124.053,0.050,0.018
+Riptide,Vance Joy,Indie Folk,0.484,0.731,0.510,101.654,0.431,0.000
+Believer,Imagine Dragons,Pop Rock,0.776,0.780,0.666,124.949,0.062,0.000
+Radioactive,Imagine Dragons,Alternative,0.448,0.784,0.236,136.245,0.106,0.000
+Numb,Linkin Park,Rock,0.496,0.863,0.243,110.018,0.005,0.000
+In the End,Linkin Park,Rock,0.556,0.864,0.400,105.143,0.010,0.000
+Bohemian Rhapsody,Queen,Classic Rock,0.414,0.404,0.224,71.105,0.271,0.000
+Lo-Fi Study Beats,ChilledCow,Lo-Fi,0.710,0.240,0.380,82.000,0.880,0.890
+Rainy Day Jazz,Miles Trio,Jazz,0.520,0.210,0.310,76.000,0.920,0.850
+Weightless,Marconi Union,Ambient,0.160,0.090,0.060,60.000,0.950,0.940
